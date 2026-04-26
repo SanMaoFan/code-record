@@ -79,6 +79,8 @@
 - [关于 canvas 实现签名和导出图片功能](/skill/关于canvas实现签名和导出图片功能)
 - [ESP32以及expressJs连接EMQ X线上MQTT服务](/skill/ESP32以及expressJs连接EMQ-X线上MQTT服务)
 - [使用ngrok实现内网穿透](/skill/使用ngrok实现内网穿透)
+- [关于ESP32通过MQTT控制电机的代码](/skill/关于ESP32通过MQTT控制电机的代码)
+- [使用爬虫抓取HCIA题目并写入word](/skill/使用爬虫抓取HCIA题目并写入word)
 
 ### simple
 
