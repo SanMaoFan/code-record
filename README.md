@@ -2,13 +2,12 @@
 
 - css: 样式相关或动画；各类关于样式、动画、自实现功能的整理；
 - plugins: 插件源码分析；剖析插件实现原理；
-- skill: 开发技巧；开发更有意思的代码，提供实际案例解决问题；
+- skill: 日常开发；开发时遇到的问题总结、开发更有意思的代码，提供实际案例解决问题；
 - static: 静态资源存放点；
 - learning: 学习、复习、扩展知识；学而不思则罔，思而不学则殆；
 - simple: 简易代码；用少量代码完成所需功能；
 - bug: 项目开发时的 bug；记录遇到的问题，方便后续查阅；
 - algorithm: 算法；算法相关；
-- daily: 日常；生活中遇到的问题与解决方案；
 
 ## 导航
 
@@ -82,6 +81,7 @@
 - [使用ngrok实现内网穿透](/skill/使用ngrok实现内网穿透)
 - [关于ESP32通过MQTT控制电机的代码](/skill/关于ESP32通过MQTT控制电机的代码)
 - [使用爬虫抓取HCIA题目并写入word](/skill/使用爬虫抓取HCIA题目并写入word)
+- [在 chrome 控制台输入 console.log 无任何输出](/skill/在chrome控制台输入console.log无任何输出/)
 
 ### simple
 
@@ -109,6 +109,4 @@
 - [二分查找法](/algorithm/二分查找法)
 - [深度优先与广度优先](/algorithm/深度优先与广度优先/)
 
-### daily
 
-- [在 chrome 控制台输入 console.log 无任何输出](/daily/在chrome控制台输入console.log无任何输出/)
