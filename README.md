@@ -1,17 +1,19 @@
 故不积跬步，无以至千里；不积小流，无以成江海。
 
-- css: 样式相关或动画；各类关于样式、动画、自实现功能的整理；
-- plugins: 插件源码分析；剖析插件实现原理；
-- skill: 日常开发；开发时遇到的问题总结、开发更有意思的代码，提供实际案例解决问题；
-- static: 静态资源存放点；
-- learning: 学习、复习、扩展知识；学而不思则罔，思而不学则殆；
-- simple: 简易代码；用少量代码完成所需功能；
-- bug: 项目开发时的 bug；记录遇到的问题，方便后续查阅；
-- algorithm: 算法；算法相关；
+- [css](#css): 样式相关或动画；各类关于样式、动画、自实现功能的整理；
+- [plugins](#plugins): 插件源码分析；剖析插件实现原理；
+- [skill](#skill): 日常开发；开发时遇到的问题总结、开发更有意思的代码，提供实际案例解决问题；
+- [static](#static): 静态资源存放点；
+- [learning](#learning): 学习、复习、扩展知识；学而不思则罔，思而不学则殆；
+- [simple](#simple): 简易代码；用少量代码完成所需功能；
+- [bug](#bug): 项目开发时的 bug；记录遇到的问题，方便后续查阅；
+- [algorithm](#algorithm): 算法；算法相关；
 
 ## 导航
 
 ### css
+
+<span id="css"></span>
 
 - [css 实现图片切换预览效果](/css/css实现图片切换预览效果/)
 - [像素图像动画](/css/像素图像动画/)
@@ -37,11 +39,15 @@
 
 ### learning
 
+<span id="learning"></span>
+
 - [闭包](/learning/闭包/)
 - [入门 MCP](/learning/入门MCP/)
 - [如何将 class 转化为 function](/learning/如何将class转化为function/)
 
 ### plugins
+
+<span id="plugins"></span>
 
 - [await-to-js](/plugins/await-to-js/)
 - [koa-jwt](/plugins/koa-jwt/)
@@ -50,6 +56,8 @@
 - [which-pm-runs](/plugins/which-pm-runs/)
 
 ### skill
+
+<span id="skill"></span>
 
 - [js 大整数相加](/skill/js大整数相加/)
 - [任务队列的中断和恢复](/skill/任务队列的中断和恢复/)
@@ -86,6 +94,8 @@
 
 ### simple
 
+<span id="simple"></span>
+
 - [复制文本到剪切板](/simple/复制文本到剪切板/)
 - [获取某个日期位于当年的第几天](/simple/获取某个日期位于当年的第几天/)
 - [将 rgb 颜色灰度化（基于光感加权平均）](/simple/将rgb颜色灰度化（基于光感加权平均）/)
@@ -96,8 +106,11 @@
 - [数组填充数据](/simple/数组填充数据/)
 - [去掉字符串中的元素标记](/simple/去掉字符串中的元素标记/)
 - [计算上传文件夹下所有文件的个数](/simple/计算上传文件夹下所有文件的个数/)
+- [判断奇偶数](/simple/判断奇偶数/)
 
 ### bug
+
+<span id="bug"></span>
 
 - [ProFormDateRangePicker 在 DrawerForm 中显示不全](/bug/ProFormDateRangePicker在DrawerForm中显示不全)
 - [用 ProFormSelect 配和 request 属性以及 showSearch 属性使用时可能出现多次搜索](/bug/用ProFormSelect配和request属性以及showSearch属性使用时可能出现多次搜索)
@@ -105,6 +118,8 @@
 - [react-native 中使用路径别名 @ 代替 src](/bug/react-native中使用路径别名@代替src)
 
 ### algorithm
+
+<span id="algorithm"></span>
 
 - [快速排序 quickSort](/algorithm/快速排序quickSort)
 - [二分查找法](/algorithm/二分查找法)
