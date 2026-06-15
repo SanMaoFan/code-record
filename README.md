@@ -7,7 +7,7 @@
 - [learning](#learning): 学习、复习、扩展知识；学而不思则罔，思而不学则殆；
 - [simple](#simple): 简易代码；用少量代码完成所需功能；
 - [bug](#bug): 项目开发时的 bug；记录遇到的问题，方便后续查阅；
-- [algorithm](#algorithm): 算法；算法相关；
+- [algorithm](#algorithm): 算法与数据结构；
 
 ## 导航
 
@@ -125,5 +125,6 @@
 - [快速排序 quickSort](/algorithm/快速排序quickSort)
 - [二分查找法](/algorithm/二分查找法)
 - [深度优先与广度优先](/algorithm/深度优先与广度优先/)
+- [最小栈问题](/algorithm/最小栈问题/)
 
 
