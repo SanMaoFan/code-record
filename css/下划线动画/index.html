@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 主要是靠 background-size 属性来控制下划线的位置从而产生动画 -->
+    <title>下划线动画</title>
+    <style>
+      .title {
+        font-size: 16px;
+        color: #333;
+        line-height: 2;
+      }
+      .title span {
+        background: linear-gradient(to right, #f90, #333);
+        background-repeat: no-repeat;
+        background-position: right bottom;
+        background-size: 0 2px;
+        transition: background-size 2s;
+      }
+
+      .title span:hover {
+        background-position: left bottom;
+        background-size: 100% 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3 class="title">
+      <span
+        >放假啊类似的经历附近受到了附近的森林解放路上的解放路上的纠纷类似的经历飞机上的浪费精力上的解放了就是到了房间啊顺利地激发了圣诞节按时到了副驾驶拉倒就法拉盛到家了分解落实到房间里到家了放假了圣诞节法律精神的理解法拉盛到家了发神经的了解爱上到家了飞机上的浪费精力上的法律手段将轮番拉升的理发师阶段</span
+      >
+    </h3>
+  </body>
+</html>
