@@ -93,6 +93,7 @@
 - [使用爬虫抓取HCIA题目并写入word](/skill/使用爬虫抓取HCIA题目并写入word)
 - [在 chrome 控制台输入 console.log 无任何输出](/skill/在chrome控制台输入console.log无任何输出/)
 - [JSON 转换中的精度问题](/skill/JSON转换中的精度问题/)
+- [nvm使用nvm ls available显示空列表](/skill/nvm使用nvm-ls-available显示空列表/)
 
 ### simple
 
