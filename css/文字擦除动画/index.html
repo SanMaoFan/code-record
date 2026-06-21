@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>行内文字消失动画</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body{
+        background: black;
+      }
+      div {
+        position: relative;
+      }
+      p {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+      span{
+        line-height: 2.2;
+      }
+      .top {
+        background-image: linear-gradient(to right, white);
+        background-repeat: no-repeat;
+        background-size: 0 100%;
+        background-position: left bottom;
+        animation: hideAnimation 3s ease-in-out ;
+        animation-fill-mode: forwards;
+        transition: background-size;
+        color: transparent;
+        z-index: 1;
+      }
+      .bottom {
+        z-index: 0;
+        color: white;
+      }
+
+      @keyframes hideAnimation {
+        0% {
+          background-size: 0 100%;
+        }
+        100% {
+          background-size: 100% 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <span class="bottom"
+        >这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;</span
+      >
+      <p>
+        <span class="top"
+          >这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;这是一串正常的文字，this is words;</span
+        >
+      </p>
+    </div>
+  </body>
+</html>
