@@ -47,6 +47,7 @@
 - [闭包](/learning/闭包/)
 - [入门 MCP](/learning/入门MCP/)
 - [如何将 class 转化为 function](/learning/如何将class转化为function/)
+- [Elasticsearch入门](/learning/Elasticsearch入门/)
 
 ### plugins
 
