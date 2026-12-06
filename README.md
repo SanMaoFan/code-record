@@ -97,6 +97,7 @@
 - [JSON 转换中的精度问题](/skill/JSON转换中的精度问题/)
 - [nvm使用nvm ls available显示空列表](/skill/nvm使用nvm-ls-available显示空列表/)
 - [DiskGenius 扩容硬盘时，硬盘显示加密并不可操作](/skill/DiskGenius扩容硬盘时，硬盘显示加密并不可操作/)
+- [node自带的sqlite发生Error: statement has been finalized](/skill/node自带的sqlite发生Error_statement_has_been_finalized)
 
 ### simple
 
