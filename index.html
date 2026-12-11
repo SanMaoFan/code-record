@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>code-record · 知识网站</title>
+  <meta name="description" content="个人知识记录门户：CSS 动效、开发技巧、插件源码、算法与踩坑笔记。">
+  <link rel="stylesheet" href="assets/portal.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>code-record</h1>
+      <p>故不积跬步，无以至千里；不积小流，无以成江海。<br>
+         本页由仓库 README.md 的导航章节自动生成，点击卡片即可查看对应示例、笔记或源码。</p>
+      <div class="links">
+        <a class="btn primary" href="README.md">查看原始 README</a>
+        <a class="btn" href="https://github.com/SanMaoFan/code-record" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b id="stat-total">—</b><span>总条目</span></div>
+        <div class="stat"><b id="stat-demo">—</b><span>可运行示例</span></div>
+        <div class="stat"><b id="stat-note">—</b><span>笔记 / 文档</span></div>
+        <div class="stat"><b id="stat-cat">—</b><span>分类</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="wrap">
+      <input id="search" class="search" type="search" placeholder="搜索标题、路径或分类…（支持中文）" autocomplete="off">
+      <div id="chips" class="chips"></div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <p id="count" style="color:var(--muted);font-size:12px;margin:14px 0 0;"></p>
+    <div id="list"></div>
+    <div id="empty" class="empty" style="display:none;">没有匹配的内容，换个关键词试试。</div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      数据来源：README.md · 更新方式：<code>node tools/gen-portal.js</code> · 托管于 GitHub Pages
+    </div>
+  </footer>
+
+  <script src="assets/entries.js"></script>
+  <script src="assets/portal.js"></script>
+</body>
+</html>

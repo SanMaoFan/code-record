@@ -1,0 +1,7 @@
+title: code-record
+description: 个人知识记录：CSS 动效、开发技巧、踩坑等笔记
+theme: jekyll-theme-minimal
+url: https://sanmaofan.github.io
+baseurl: /code-record
+exclude:
+  - tools

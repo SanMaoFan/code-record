@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>源码查看 · code-record</title>
+  <link rel="stylesheet" href="assets/portal.css">
+  <style>
+    .bar { display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:24px 0 12px; }
+    .bar a { font-size:13px; color:var(--accent); }
+    .file { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; color:var(--muted); overflow-wrap:anywhere; }
+    pre {
+      margin:0 0 40px; padding:18px 20px; border:1px solid var(--border); border-radius:12px;
+      background:var(--panel); overflow:auto; font-size:12.5px; line-height:1.7;
+      font-family:ui-monospace,SFMono-Regular,Consolas,monospace; tab-size:2;
+    }
+    .line { display:block; }
+    .line::before {
+      content:attr(data-n); display:inline-block; width:42px; margin-right:14px;
+      text-align:right; color:var(--muted); user-select:none; opacity:.6;
+    }
+    .tip { color:var(--muted); font-size:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="bar">
+      <a class="btn" href="index.html">← 返回知识门户</a>
+      <span id="file" class="file"></span>
+      <a id="github" class="btn" target="_blank" rel="noopener noreferrer" href="#">在 GitHub 查看 ↗</a>
+    </div>
+    <p id="tip" class="tip"></p>
+    <pre id="code"></pre>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var raw = params.get('p') || '';
+      var fileEl = document.getElementById('file');
+      var codeEl = document.getElementById('code');
+      var tipEl = document.getElementById('tip');
+      var ghEl = document.getElementById('github');
+
+      if (!raw) {
+        tipEl.textContent = '缺少文件参数。';
+        return;
+      }
+
+      var segs = raw.split('/').map(function (s) { return encodeURIComponent(s); }).join('/');
+      fileEl.textContent = raw;
+      ghEl.href = 'https://github.com/SanMaoFan/code-record/blob/main/' + segs;
+
+      fetch(raw, { cache: 'no-store' })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.text();
+        })
+        .then(function (text) {
+          tipEl.textContent = '共 ' + text.split(/\r?\n/).length + ' 行';
+          codeEl.textContent = '';
+          text.replace(/\r\n/g, '\n').split('\n').forEach(function (line, i) {
+            var span = document.createElement('span');
+            span.className = 'line';
+            span.setAttribute('data-n', String(i + 1));
+            span.textContent = line || ' ';
+            codeEl.appendChild(span);
+          });
+        })
+        .catch(function (err) {
+          tipEl.textContent = '无法直接加载文件（' + err.message + '）。若通过本地 file:// 打开，请改用 GitHub Pages 地址，或点击上方 GitHub 链接查看。';
+        });
+    })();
+  </script>
+</body>
+</html>
