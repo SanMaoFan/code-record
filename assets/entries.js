@@ -1,270 +1,6 @@
 // 由 tools/gen-portal.js 自动生成，请勿手工编辑。
-// 生成时间：2026-12-11T13:37:17.925Z
+// 生成时间：2026-12-11T13:59:07.637Z
 window.PORTAL_ENTRIES = [
-  {
-    "title": "css 实现图片切换预览效果",
-    "category": "css",
-    "href": "css/css%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%88%87%E6%8D%A2%E9%A2%84%E8%A7%88%E6%95%88%E6%9E%9C/",
-    "kind": "demo",
-    "path": "css/css实现图片切换预览效果/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/css%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%88%87%E6%8D%A2%E9%A2%84%E8%A7%88%E6%95%88%E6%9E%9C/index.html"
-  },
-  {
-    "title": "像素图像动画",
-    "category": "css",
-    "href": "css/%E5%83%8F%E7%B4%A0%E5%9B%BE%E5%83%8F%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/像素图像动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%83%8F%E7%B4%A0%E5%9B%BE%E5%83%8F%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "冒泡文字提示框",
-    "category": "css",
-    "href": "css/%E5%86%92%E6%B3%A1%E6%96%87%E5%AD%97%E6%8F%90%E7%A4%BA%E6%A1%86/",
-    "kind": "demo",
-    "path": "css/冒泡文字提示框/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%86%92%E6%B3%A1%E6%96%87%E5%AD%97%E6%8F%90%E7%A4%BA%E6%A1%86/index.html"
-  },
-  {
-    "title": "原生音频 api 初始尝试",
-    "category": "css",
-    "href": "css/%E5%8E%9F%E7%94%9F%E9%9F%B3%E9%A2%91api%E5%88%9D%E5%A7%8B%E5%B0%9D%E8%AF%95/",
-    "kind": "demo",
-    "path": "css/原生音频api初始尝试/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%8E%9F%E7%94%9F%E9%9F%B3%E9%A2%91api%E5%88%9D%E5%A7%8B%E5%B0%9D%E8%AF%95/index.html"
-  },
-  {
-    "title": "图片像素化",
-    "category": "css",
-    "href": "css/%E5%9B%BE%E7%89%87%E5%83%8F%E7%B4%A0%E5%8C%96/",
-    "kind": "demo",
-    "path": "css/图片像素化/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%9B%BE%E7%89%87%E5%83%8F%E7%B4%A0%E5%8C%96/index.html"
-  },
-  {
-    "title": "彩色发光液体碗动画",
-    "category": "css",
-    "href": "css/%E5%BD%A9%E8%89%B2%E5%8F%91%E5%85%89%E6%B6%B2%E4%BD%93%E7%A2%97%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/彩色发光液体碗动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%BD%A9%E8%89%B2%E5%8F%91%E5%85%89%E6%B6%B2%E4%BD%93%E7%A2%97%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "文字扫描效果",
-    "category": "css",
-    "href": "css/%E6%96%87%E5%AD%97%E6%89%AB%E6%8F%8F%E6%95%88%E6%9E%9C/",
-    "kind": "demo",
-    "path": "css/文字扫描效果/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E6%89%AB%E6%8F%8F%E6%95%88%E6%9E%9C/index.html"
-  },
-  {
-    "title": "文字立起的效果",
-    "category": "css",
-    "href": "css/%E6%96%87%E5%AD%97%E7%AB%8B%E8%B5%B7%E7%9A%84%E6%95%88%E6%9E%9C/",
-    "kind": "demo",
-    "path": "css/文字立起的效果/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E7%AB%8B%E8%B5%B7%E7%9A%84%E6%95%88%E6%9E%9C/index.html"
-  },
-  {
-    "title": "文字镂空",
-    "category": "css",
-    "href": "css/%E6%96%87%E5%AD%97%E9%95%82%E7%A9%BA/",
-    "kind": "demo",
-    "path": "css/文字镂空/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E9%95%82%E7%A9%BA/index.html"
-  },
-  {
-    "title": "流光按钮",
-    "category": "css",
-    "href": "css/%E6%B5%81%E5%85%89%E6%8C%89%E9%92%AE/",
-    "kind": "demo",
-    "path": "css/流光按钮/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B5%81%E5%85%89%E6%8C%89%E9%92%AE/index.html"
-  },
-  {
-    "title": "浏览器多窗口堆叠特效",
-    "category": "css",
-    "href": "css/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E5%A0%86%E5%8F%A0%E7%89%B9%E6%95%88/",
-    "kind": "demo",
-    "path": "css/浏览器多窗口堆叠特效/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E5%A0%86%E5%8F%A0%E7%89%B9%E6%95%88/index.html"
-  },
-  {
-    "title": "添加购物车时的抛物线动画",
-    "category": "css",
-    "href": "css/%E6%B7%BB%E5%8A%A0%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%97%B6%E7%9A%84%E6%8A%9B%E7%89%A9%E7%BA%BF%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/添加购物车时的抛物线动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B7%BB%E5%8A%A0%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%97%B6%E7%9A%84%E6%8A%9B%E7%89%A9%E7%BA%BF%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "环形文字",
-    "category": "css",
-    "href": "css/%E7%8E%AF%E5%BD%A2%E6%96%87%E5%AD%97/",
-    "kind": "demo",
-    "path": "css/环形文字/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E7%8E%AF%E5%BD%A2%E6%96%87%E5%AD%97/index.html"
-  },
-  {
-    "title": "纯 CSS 就实现边界碰撞检测",
-    "category": "css",
-    "href": "css/%E7%BA%AFCSS%E5%B0%B1%E5%AE%9E%E7%8E%B0%E8%BE%B9%E7%95%8C%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B/",
-    "kind": "demo",
-    "path": "css/纯CSS就实现边界碰撞检测/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E7%BA%AFCSS%E5%B0%B1%E5%AE%9E%E7%8E%B0%E8%BE%B9%E7%95%8C%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B/index.html"
-  },
-  {
-    "title": "边界动画",
-    "category": "css",
-    "href": "css/%E8%BE%B9%E7%95%8C%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/边界动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E8%BE%B9%E7%95%8C%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "雨滴动画",
-    "category": "css",
-    "href": "css/%E9%9B%A8%E6%BB%B4%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/雨滴动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E9%9B%A8%E6%BB%B4%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "雷雨动画",
-    "category": "css",
-    "href": "css/%E9%9B%B7%E9%9B%A8%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/雷雨动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E9%9B%B7%E9%9B%A8%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "浮动的 placeholder",
-    "category": "css",
-    "href": "css/%E6%B5%AE%E5%8A%A8%E7%9A%84placeholder/",
-    "kind": "demo",
-    "path": "css/浮动的placeholder/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B5%AE%E5%8A%A8%E7%9A%84placeholder/index.html"
-  },
-  {
-    "title": "卡牌悬停-粗糙版",
-    "category": "css",
-    "href": "css/%E5%8D%A1%E7%89%8C%E6%82%AC%E5%81%9C-%E7%B2%97%E7%B3%99%E7%89%88/",
-    "kind": "demo",
-    "path": "css/卡牌悬停-粗糙版/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%8D%A1%E7%89%8C%E6%82%AC%E5%81%9C-%E7%B2%97%E7%B3%99%E7%89%88/index.html"
-  },
-  {
-    "title": "星际穿越",
-    "category": "css",
-    "href": "css/%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A/",
-    "kind": "demo",
-    "path": "css/星际穿越/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A/index.html"
-  },
-  {
-    "title": "竖形进度条渐变动画",
-    "category": "css",
-    "href": "css/%E7%AB%96%E5%BD%A2%E8%BF%9B%E5%BA%A6%E6%9D%A1%E6%B8%90%E5%8F%98%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/竖形进度条渐变动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E7%AB%96%E5%BD%A2%E8%BF%9B%E5%BA%A6%E6%9D%A1%E6%B8%90%E5%8F%98%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "心跳动画(竖条形)",
-    "category": "css",
-    "href": "css/%E5%BF%83%E8%B7%B3%E5%8A%A8%E7%94%BB(%E7%AB%96%E6%9D%A1%E5%BD%A2)/",
-    "kind": "demo",
-    "path": "css/心跳动画(竖条形)/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%BF%83%E8%B7%B3%E5%8A%A8%E7%94%BB(%E7%AB%96%E6%9D%A1%E5%BD%A2)/index.html"
-  },
-  {
-    "title": "下划线动画",
-    "category": "css",
-    "href": "css/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/下划线动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "文字擦除动画",
-    "category": "css",
-    "href": "css/%E6%96%87%E5%AD%97%E6%93%A6%E9%99%A4%E5%8A%A8%E7%94%BB/",
-    "kind": "demo",
-    "path": "css/文字擦除动画/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E6%93%A6%E9%99%A4%E5%8A%A8%E7%94%BB/index.html"
-  },
-  {
-    "title": "闭包",
-    "category": "learning",
-    "href": "learning/%E9%97%AD%E5%8C%85/README.md",
-    "kind": "note",
-    "path": "learning/闭包/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E9%97%AD%E5%8C%85/README.md"
-  },
-  {
-    "title": "入门 MCP",
-    "category": "learning",
-    "href": "learning/%E5%85%A5%E9%97%A8MCP/README.md",
-    "kind": "note",
-    "path": "learning/入门MCP/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E5%85%A5%E9%97%A8MCP/README.md"
-  },
-  {
-    "title": "如何将 class 转化为 function",
-    "category": "learning",
-    "href": "learning/%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction/README.md",
-    "kind": "note",
-    "path": "learning/如何将class转化为function/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction/README.md"
-  },
-  {
-    "title": "Elasticsearch入门",
-    "category": "learning",
-    "href": "learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md",
-    "kind": "note",
-    "path": "learning/Elasticsearch入门/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md"
-  },
-  {
-    "title": "await-to-js",
-    "category": "plugins",
-    "href": "view.html?p=plugins%2Fawait-to-js%2Findex.js",
-    "kind": "code",
-    "path": "plugins/await-to-js/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/await-to-js/index.js"
-  },
-  {
-    "title": "koa-jwt",
-    "category": "plugins",
-    "href": "view.html?p=plugins%2Fkoa-jwt%2Findex.js",
-    "kind": "code",
-    "path": "plugins/koa-jwt/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/koa-jwt/index.js"
-  },
-  {
-    "title": "koa-unless",
-    "category": "plugins",
-    "href": "view.html?p=plugins%2Fkoa-unless%2Findex.js",
-    "kind": "code",
-    "path": "plugins/koa-unless/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/koa-unless/index.js"
-  },
-  {
-    "title": "only-allow",
-    "category": "plugins",
-    "href": "plugins/only-allow/README.md",
-    "kind": "note",
-    "path": "plugins/only-allow/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/only-allow/README.md"
-  },
-  {
-    "title": "which-pm-runs",
-    "category": "plugins",
-    "href": "view.html?p=plugins%2Fwhich-pm-runs%2Findex.js",
-    "kind": "code",
-    "path": "plugins/which-pm-runs/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/which-pm-runs/index.js"
-  },
   {
     "title": "js 大整数相加",
     "category": "skill",
@@ -546,6 +282,270 @@ window.PORTAL_ENTRIES = [
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/node%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized/README.md"
   },
   {
+    "title": "css 实现图片切换预览效果",
+    "category": "css",
+    "href": "css/css%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%88%87%E6%8D%A2%E9%A2%84%E8%A7%88%E6%95%88%E6%9E%9C/",
+    "kind": "demo",
+    "path": "css/css实现图片切换预览效果/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/css%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%88%87%E6%8D%A2%E9%A2%84%E8%A7%88%E6%95%88%E6%9E%9C/index.html"
+  },
+  {
+    "title": "像素图像动画",
+    "category": "css",
+    "href": "css/%E5%83%8F%E7%B4%A0%E5%9B%BE%E5%83%8F%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/像素图像动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%83%8F%E7%B4%A0%E5%9B%BE%E5%83%8F%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "冒泡文字提示框",
+    "category": "css",
+    "href": "css/%E5%86%92%E6%B3%A1%E6%96%87%E5%AD%97%E6%8F%90%E7%A4%BA%E6%A1%86/",
+    "kind": "demo",
+    "path": "css/冒泡文字提示框/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%86%92%E6%B3%A1%E6%96%87%E5%AD%97%E6%8F%90%E7%A4%BA%E6%A1%86/index.html"
+  },
+  {
+    "title": "原生音频 api 初始尝试",
+    "category": "css",
+    "href": "css/%E5%8E%9F%E7%94%9F%E9%9F%B3%E9%A2%91api%E5%88%9D%E5%A7%8B%E5%B0%9D%E8%AF%95/",
+    "kind": "demo",
+    "path": "css/原生音频api初始尝试/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%8E%9F%E7%94%9F%E9%9F%B3%E9%A2%91api%E5%88%9D%E5%A7%8B%E5%B0%9D%E8%AF%95/index.html"
+  },
+  {
+    "title": "图片像素化",
+    "category": "css",
+    "href": "css/%E5%9B%BE%E7%89%87%E5%83%8F%E7%B4%A0%E5%8C%96/",
+    "kind": "demo",
+    "path": "css/图片像素化/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%9B%BE%E7%89%87%E5%83%8F%E7%B4%A0%E5%8C%96/index.html"
+  },
+  {
+    "title": "彩色发光液体碗动画",
+    "category": "css",
+    "href": "css/%E5%BD%A9%E8%89%B2%E5%8F%91%E5%85%89%E6%B6%B2%E4%BD%93%E7%A2%97%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/彩色发光液体碗动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%BD%A9%E8%89%B2%E5%8F%91%E5%85%89%E6%B6%B2%E4%BD%93%E7%A2%97%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "文字扫描效果",
+    "category": "css",
+    "href": "css/%E6%96%87%E5%AD%97%E6%89%AB%E6%8F%8F%E6%95%88%E6%9E%9C/",
+    "kind": "demo",
+    "path": "css/文字扫描效果/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E6%89%AB%E6%8F%8F%E6%95%88%E6%9E%9C/index.html"
+  },
+  {
+    "title": "文字立起的效果",
+    "category": "css",
+    "href": "css/%E6%96%87%E5%AD%97%E7%AB%8B%E8%B5%B7%E7%9A%84%E6%95%88%E6%9E%9C/",
+    "kind": "demo",
+    "path": "css/文字立起的效果/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E7%AB%8B%E8%B5%B7%E7%9A%84%E6%95%88%E6%9E%9C/index.html"
+  },
+  {
+    "title": "文字镂空",
+    "category": "css",
+    "href": "css/%E6%96%87%E5%AD%97%E9%95%82%E7%A9%BA/",
+    "kind": "demo",
+    "path": "css/文字镂空/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E9%95%82%E7%A9%BA/index.html"
+  },
+  {
+    "title": "流光按钮",
+    "category": "css",
+    "href": "css/%E6%B5%81%E5%85%89%E6%8C%89%E9%92%AE/",
+    "kind": "demo",
+    "path": "css/流光按钮/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B5%81%E5%85%89%E6%8C%89%E9%92%AE/index.html"
+  },
+  {
+    "title": "浏览器多窗口堆叠特效",
+    "category": "css",
+    "href": "css/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E5%A0%86%E5%8F%A0%E7%89%B9%E6%95%88/",
+    "kind": "demo",
+    "path": "css/浏览器多窗口堆叠特效/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B5%8F%E8%A7%88%E5%99%A8%E5%A4%9A%E7%AA%97%E5%8F%A3%E5%A0%86%E5%8F%A0%E7%89%B9%E6%95%88/index.html"
+  },
+  {
+    "title": "添加购物车时的抛物线动画",
+    "category": "css",
+    "href": "css/%E6%B7%BB%E5%8A%A0%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%97%B6%E7%9A%84%E6%8A%9B%E7%89%A9%E7%BA%BF%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/添加购物车时的抛物线动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B7%BB%E5%8A%A0%E8%B4%AD%E7%89%A9%E8%BD%A6%E6%97%B6%E7%9A%84%E6%8A%9B%E7%89%A9%E7%BA%BF%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "环形文字",
+    "category": "css",
+    "href": "css/%E7%8E%AF%E5%BD%A2%E6%96%87%E5%AD%97/",
+    "kind": "demo",
+    "path": "css/环形文字/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E7%8E%AF%E5%BD%A2%E6%96%87%E5%AD%97/index.html"
+  },
+  {
+    "title": "纯 CSS 就实现边界碰撞检测",
+    "category": "css",
+    "href": "css/%E7%BA%AFCSS%E5%B0%B1%E5%AE%9E%E7%8E%B0%E8%BE%B9%E7%95%8C%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B/",
+    "kind": "demo",
+    "path": "css/纯CSS就实现边界碰撞检测/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E7%BA%AFCSS%E5%B0%B1%E5%AE%9E%E7%8E%B0%E8%BE%B9%E7%95%8C%E7%A2%B0%E6%92%9E%E6%A3%80%E6%B5%8B/index.html"
+  },
+  {
+    "title": "边界动画",
+    "category": "css",
+    "href": "css/%E8%BE%B9%E7%95%8C%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/边界动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E8%BE%B9%E7%95%8C%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "雨滴动画",
+    "category": "css",
+    "href": "css/%E9%9B%A8%E6%BB%B4%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/雨滴动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E9%9B%A8%E6%BB%B4%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "雷雨动画",
+    "category": "css",
+    "href": "css/%E9%9B%B7%E9%9B%A8%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/雷雨动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E9%9B%B7%E9%9B%A8%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "浮动的 placeholder",
+    "category": "css",
+    "href": "css/%E6%B5%AE%E5%8A%A8%E7%9A%84placeholder/",
+    "kind": "demo",
+    "path": "css/浮动的placeholder/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%B5%AE%E5%8A%A8%E7%9A%84placeholder/index.html"
+  },
+  {
+    "title": "卡牌悬停-粗糙版",
+    "category": "css",
+    "href": "css/%E5%8D%A1%E7%89%8C%E6%82%AC%E5%81%9C-%E7%B2%97%E7%B3%99%E7%89%88/",
+    "kind": "demo",
+    "path": "css/卡牌悬停-粗糙版/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%8D%A1%E7%89%8C%E6%82%AC%E5%81%9C-%E7%B2%97%E7%B3%99%E7%89%88/index.html"
+  },
+  {
+    "title": "星际穿越",
+    "category": "css",
+    "href": "css/%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A/",
+    "kind": "demo",
+    "path": "css/星际穿越/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%98%9F%E9%99%85%E7%A9%BF%E8%B6%8A/index.html"
+  },
+  {
+    "title": "竖形进度条渐变动画",
+    "category": "css",
+    "href": "css/%E7%AB%96%E5%BD%A2%E8%BF%9B%E5%BA%A6%E6%9D%A1%E6%B8%90%E5%8F%98%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/竖形进度条渐变动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E7%AB%96%E5%BD%A2%E8%BF%9B%E5%BA%A6%E6%9D%A1%E6%B8%90%E5%8F%98%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "心跳动画(竖条形)",
+    "category": "css",
+    "href": "css/%E5%BF%83%E8%B7%B3%E5%8A%A8%E7%94%BB(%E7%AB%96%E6%9D%A1%E5%BD%A2)/",
+    "kind": "demo",
+    "path": "css/心跳动画(竖条形)/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E5%BF%83%E8%B7%B3%E5%8A%A8%E7%94%BB(%E7%AB%96%E6%9D%A1%E5%BD%A2)/index.html"
+  },
+  {
+    "title": "下划线动画",
+    "category": "css",
+    "href": "css/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/下划线动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "文字擦除动画",
+    "category": "css",
+    "href": "css/%E6%96%87%E5%AD%97%E6%93%A6%E9%99%A4%E5%8A%A8%E7%94%BB/",
+    "kind": "demo",
+    "path": "css/文字擦除动画/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/css/%E6%96%87%E5%AD%97%E6%93%A6%E9%99%A4%E5%8A%A8%E7%94%BB/index.html"
+  },
+  {
+    "title": "闭包",
+    "category": "learning",
+    "href": "learning/%E9%97%AD%E5%8C%85/README.md",
+    "kind": "note",
+    "path": "learning/闭包/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E9%97%AD%E5%8C%85/README.md"
+  },
+  {
+    "title": "入门 MCP",
+    "category": "learning",
+    "href": "learning/%E5%85%A5%E9%97%A8MCP/README.md",
+    "kind": "note",
+    "path": "learning/入门MCP/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E5%85%A5%E9%97%A8MCP/README.md"
+  },
+  {
+    "title": "如何将 class 转化为 function",
+    "category": "learning",
+    "href": "learning/%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction/README.md",
+    "kind": "note",
+    "path": "learning/如何将class转化为function/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction/README.md"
+  },
+  {
+    "title": "Elasticsearch入门",
+    "category": "learning",
+    "href": "learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md",
+    "kind": "note",
+    "path": "learning/Elasticsearch入门/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md"
+  },
+  {
+    "title": "await-to-js",
+    "category": "plugins",
+    "href": "view.html?p=plugins%2Fawait-to-js%2Findex.js",
+    "kind": "code",
+    "path": "plugins/await-to-js/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/await-to-js/index.js"
+  },
+  {
+    "title": "koa-jwt",
+    "category": "plugins",
+    "href": "view.html?p=plugins%2Fkoa-jwt%2Findex.js",
+    "kind": "code",
+    "path": "plugins/koa-jwt/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/koa-jwt/index.js"
+  },
+  {
+    "title": "koa-unless",
+    "category": "plugins",
+    "href": "view.html?p=plugins%2Fkoa-unless%2Findex.js",
+    "kind": "code",
+    "path": "plugins/koa-unless/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/koa-unless/index.js"
+  },
+  {
+    "title": "only-allow",
+    "category": "plugins",
+    "href": "plugins/only-allow/README.md",
+    "kind": "note",
+    "path": "plugins/only-allow/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/only-allow/README.md"
+  },
+  {
+    "title": "which-pm-runs",
+    "category": "plugins",
+    "href": "view.html?p=plugins%2Fwhich-pm-runs%2Findex.js",
+    "kind": "code",
+    "path": "plugins/which-pm-runs/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/which-pm-runs/index.js"
+  },
+  {
     "title": "复制文本到剪切板",
     "category": "simple",
     "href": "view.html?p=simple%2F%E5%A4%8D%E5%88%B6%E6%96%87%E6%9C%AC%E5%88%B0%E5%89%AA%E5%88%87%E6%9D%BF%2Findex.js",
@@ -700,16 +700,16 @@ window.PORTAL_ENTRIES = [
 ];
 window.PORTAL_META = {
   "counts": {
-    "demo": 33,
-    "note": 16,
     "code": 37,
-    "doc": 1
+    "demo": 33,
+    "doc": 1,
+    "note": 16
   },
   "categories": [
+    "skill",
     "css",
     "learning",
     "plugins",
-    "skill",
     "simple",
     "bug",
     "algorithm"

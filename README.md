@@ -1,8 +1,8 @@
 故不积跬步，无以至千里；不积小流，无以成江海。
 
+- [skill](#skill): 日常开发；开发时遇到的问题总结、开发更有意思的代码，提供实际案例解决问题；
 - [css](#css): 样式相关或动画；各类关于样式、动画、自实现功能的整理；
 - [plugins](#plugins): 插件源码分析；剖析插件实现原理；
-- [skill](#skill): 日常开发；开发时遇到的问题总结、开发更有意思的代码，提供实际案例解决问题；
 - [static](#static): 静态资源存放点；
 - [learning](#learning): 学习、复习、扩展知识；学而不思则罔，思而不学则殆；
 - [simple](#simple): 简易代码；用少量代码完成所需功能；
@@ -10,6 +10,46 @@
 - [algorithm](#algorithm): 算法与数据结构；
 
 ## 导航
+
+### skill
+
+<span id="skill"></span>
+
+- [js 大整数相加](/skill/js大整数相加/)
+- [任务队列的中断和恢复](/skill/任务队列的中断和恢复/)
+- [数组合并、扁平化、去重、取余排列](/skill/数组合并、扁平化、去重、取余排列/)
+- [触发迅雷下载](/skill/触发迅雷下载/)
+- [设置请求的重试次数](/skill/设置请求的重试次数/)
+- [链式调用与延迟执行](/skill/链式调用与延迟执行/)
+- [防止中文输入法导致的高频事件](/skill/防止中文输入法导致的高频事件/)
+- [消除代码异步性](/skill/消除代码异步性/)
+- [二进制上传文件](/skill/二进制上传文件/)
+- [并发任务控制](/skill/并发任务控制/)
+- [根据树对象生成树结构内容的文档](/skill/根据树对象生成树结构内容的文档/)
+- [数组或对象转树形数据的方案](/skill/数组或对象转树形数据的方案/)
+- [纯前端实现图片压缩](/skill/纯前端实现图片压缩/)
+- [前端防水印篡改-vue3](/skill/前端防水印篡改-vue3)
+- [算法-二分查找](/skill/算法-二分查找)
+- [打发时间--将相同类型数据归为一类](/skill/打发时间--将相同类型数据归为一类)
+- [使用 Promise 模拟浏览器控制并发请求](/skill/使用Promise模拟浏览器控制并发请求)
+- [如何让文件连接在浏览器中打开时不是预览，而是直接下载](/skill/直接下载文件)
+- [使用 ant-design 时，将所有 icon 展示在下拉框中](/skill/使用ant-design时，将所有icon展示在下拉框中)
+- [使用 js 调用摄像头拍照](/skill/使用js调用摄像头拍照)
+- [手部识别和追踪效果](/skill/手部识别和追踪特效)
+- [使用浏览器 TTS 朗读文本](/skill/使用浏览器TTS朗读文本)
+- [使用 nodejs 批量下载 gitee 仓库](/skill/使用nodejs批量下载gitee仓库)
+- [基于 Calibre 的电子书转换功能](/skill/基于Calibre的电子书转换功能)
+- [react-native 获取状态栏高度](/skill/react-native获取状态栏高度)
+- [关于 canvas 实现签名和导出图片功能](/skill/关于canvas实现签名和导出图片功能)
+- [ESP32以及expressJs连接EMQ X线上MQTT服务](/skill/ESP32以及expressJs连接EMQ-X线上MQTT服务)
+- [使用ngrok实现内网穿透](/skill/使用ngrok实现内网穿透)
+- [关于ESP32通过MQTT控制电机的代码](/skill/关于ESP32通过MQTT控制电机的代码)
+- [使用爬虫抓取HCIA题目并写入word](/skill/使用爬虫抓取HCIA题目并写入word)
+- [在 chrome 控制台输入 console.log 无任何输出](/skill/在chrome控制台输入console.log无任何输出/)
+- [JSON 转换中的精度问题](/skill/JSON转换中的精度问题/)
+- [nvm使用nvm ls available显示空列表](/skill/nvm使用nvm-ls-available显示空列表/)
+- [DiskGenius 扩容硬盘时，硬盘显示加密并不可操作](/skill/DiskGenius扩容硬盘时，硬盘显示加密并不可操作/)
+- [node自带的sqlite发生Error: statement has been finalized](/skill/node自带的sqlite发生Error_statement_has_been_finalized)
 
 ### css
 
@@ -58,46 +98,6 @@
 - [koa-unless](/plugins/koa-unless/)
 - [only-allow](/plugins/only-allow/)
 - [which-pm-runs](/plugins/which-pm-runs/)
-
-### skill
-
-<span id="skill"></span>
-
-- [js 大整数相加](/skill/js大整数相加/)
-- [任务队列的中断和恢复](/skill/任务队列的中断和恢复/)
-- [数组合并、扁平化、去重、取余排列](/skill/数组合并、扁平化、去重、取余排列/)
-- [触发迅雷下载](/skill/触发迅雷下载/)
-- [设置请求的重试次数](/skill/设置请求的重试次数/)
-- [链式调用与延迟执行](/skill/链式调用与延迟执行/)
-- [防止中文输入法导致的高频事件](/skill/防止中文输入法导致的高频事件/)
-- [消除代码异步性](/skill/消除代码异步性/)
-- [二进制上传文件](/skill/二进制上传文件/)
-- [并发任务控制](/skill/并发任务控制/)
-- [根据树对象生成树结构内容的文档](/skill/根据树对象生成树结构内容的文档/)
-- [数组或对象转树形数据的方案](/skill/数组或对象转树形数据的方案/)
-- [纯前端实现图片压缩](/skill/纯前端实现图片压缩/)
-- [前端防水印篡改-vue3](/skill/前端防水印篡改-vue3)
-- [算法-二分查找](/skill/算法-二分查找)
-- [打发时间--将相同类型数据归为一类](/skill/打发时间--将相同类型数据归为一类)
-- [使用 Promise 模拟浏览器控制并发请求](/skill/使用Promise模拟浏览器控制并发请求)
-- [如何让文件连接在浏览器中打开时不是预览，而是直接下载](/skill/直接下载文件)
-- [使用 ant-design 时，将所有 icon 展示在下拉框中](/skill/使用ant-design时，将所有icon展示在下拉框中)
-- [使用 js 调用摄像头拍照](/skill/使用js调用摄像头拍照)
-- [手部识别和追踪效果](/skill/手部识别和追踪特效)
-- [使用浏览器 TTS 朗读文本](/skill/使用浏览器TTS朗读文本)
-- [使用 nodejs 批量下载 gitee 仓库](/skill/使用nodejs批量下载gitee仓库)
-- [基于 Calibre 的电子书转换功能](/skill/基于Calibre的电子书转换功能)
-- [react-native 获取状态栏高度](/skill/react-native获取状态栏高度)
-- [关于 canvas 实现签名和导出图片功能](/skill/关于canvas实现签名和导出图片功能)
-- [ESP32以及expressJs连接EMQ X线上MQTT服务](/skill/ESP32以及expressJs连接EMQ-X线上MQTT服务)
-- [使用ngrok实现内网穿透](/skill/使用ngrok实现内网穿透)
-- [关于ESP32通过MQTT控制电机的代码](/skill/关于ESP32通过MQTT控制电机的代码)
-- [使用爬虫抓取HCIA题目并写入word](/skill/使用爬虫抓取HCIA题目并写入word)
-- [在 chrome 控制台输入 console.log 无任何输出](/skill/在chrome控制台输入console.log无任何输出/)
-- [JSON 转换中的精度问题](/skill/JSON转换中的精度问题/)
-- [nvm使用nvm ls available显示空列表](/skill/nvm使用nvm-ls-available显示空列表/)
-- [DiskGenius 扩容硬盘时，硬盘显示加密并不可操作](/skill/DiskGenius扩容硬盘时，硬盘显示加密并不可操作/)
-- [node自带的sqlite发生Error: statement has been finalized](/skill/node自带的sqlite发生Error_statement_has_been_finalized)
 
 ### simple
 
