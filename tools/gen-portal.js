@@ -29,6 +29,13 @@ const ALIASES = {
   'skill/算法-二分查找': 'algorithm/二分查找法'
 };
 
+// 这些文件含 {{ }}，Jekyll 会将其当作 Liquid 标签而构建失败，已在 _config.yml 中排除。
+// 门户侧改走 view.html 展示原文，保证内容仍可访问。
+const JELLY_INCOMPATIBLE = new Set([
+  'bug/ProTable设置多列并使用勾选框时,勾选会卡顿/README.md',
+  'bug/ProFormDateRangePicker在DrawerForm中显示不全/README.md'
+]);
+
 function encodeSegments(p) {
   return p.split('/').map((seg) => (seg ? encodeURIComponent(seg) : '')).join('/');
 }
@@ -71,6 +78,13 @@ function resolveEntry(rawTarget) {
           return { href: encodeSegments(file), kind: 'doc', target: file };
         }
         if (candidate.toLowerCase() === 'readme.md') {
+          if (JELLY_INCOMPATIBLE.has(file)) {
+            return {
+              href: `view.html?p=${encodeURIComponent(file)}`,
+              kind: 'code',
+              target: file
+            };
+          }
           return { href: encodeSegments(file), kind: 'note', target: file };
         }
         // 纯源码条目统一走代码查看页，避免浏览器直接下载或显示裸文本

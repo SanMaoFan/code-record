@@ -1,5 +1,5 @@
 // 由 tools/gen-portal.js 自动生成，请勿手工编辑。
-// 生成时间：2026-12-11T13:10:41.002Z
+// 生成时间：2026-12-11T13:37:17.925Z
 window.PORTAL_ENTRIES = [
   {
     "title": "css 实现图片切换预览效果",
@@ -636,8 +636,8 @@ window.PORTAL_ENTRIES = [
   {
     "title": "ProFormDateRangePicker 在 DrawerForm 中显示不全",
     "category": "bug",
-    "href": "bug/ProFormDateRangePicker%E5%9C%A8DrawerForm%E4%B8%AD%E6%98%BE%E7%A4%BA%E4%B8%8D%E5%85%A8/README.md",
-    "kind": "note",
+    "href": "view.html?p=bug%2FProFormDateRangePicker%E5%9C%A8DrawerForm%E4%B8%AD%E6%98%BE%E7%A4%BA%E4%B8%8D%E5%85%A8%2FREADME.md",
+    "kind": "code",
     "path": "bug/ProFormDateRangePicker在DrawerForm中显示不全/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/bug/ProFormDateRangePicker%E5%9C%A8DrawerForm%E4%B8%AD%E6%98%BE%E7%A4%BA%E4%B8%8D%E5%85%A8/README.md"
   },
@@ -652,8 +652,8 @@ window.PORTAL_ENTRIES = [
   {
     "title": "用 @ant-design/pro-components 依赖中的 ProTable 组件开发时，如果列过多，并要使用勾选框时，其勾选过程中会卡顿并过慢",
     "category": "bug",
-    "href": "bug/ProTable%E8%AE%BE%E7%BD%AE%E5%A4%9A%E5%88%97%E5%B9%B6%E4%BD%BF%E7%94%A8%E5%8B%BE%E9%80%89%E6%A1%86%E6%97%B6%2C%E5%8B%BE%E9%80%89%E4%BC%9A%E5%8D%A1%E9%A1%BF/README.md",
-    "kind": "note",
+    "href": "view.html?p=bug%2FProTable%E8%AE%BE%E7%BD%AE%E5%A4%9A%E5%88%97%E5%B9%B6%E4%BD%BF%E7%94%A8%E5%8B%BE%E9%80%89%E6%A1%86%E6%97%B6%2C%E5%8B%BE%E9%80%89%E4%BC%9A%E5%8D%A1%E9%A1%BF%2FREADME.md",
+    "kind": "code",
     "path": "bug/ProTable设置多列并使用勾选框时,勾选会卡顿/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/bug/ProTable%E8%AE%BE%E7%BD%AE%E5%A4%9A%E5%88%97%E5%B9%B6%E4%BD%BF%E7%94%A8%E5%8B%BE%E9%80%89%E6%A1%86%E6%97%B6%2C%E5%8B%BE%E9%80%89%E4%BC%9A%E5%8D%A1%E9%A1%BF/README.md"
   },
@@ -701,8 +701,8 @@ window.PORTAL_ENTRIES = [
 window.PORTAL_META = {
   "counts": {
     "demo": 33,
-    "note": 18,
-    "code": 35,
+    "note": 16,
+    "code": 37,
     "doc": 1
   },
   "categories": [
