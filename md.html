@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>文档 · code-record</title>
+  <link rel="stylesheet" href="assets/vendor/github-markdown.css">
+  <link rel="stylesheet" href="assets/vendor/github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="assets/vendor/highlight.css">
+  <link rel="stylesheet" href="assets/vendor/highlight-dark.css" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="assets/portal.css">
+  <style>
+    .bar { display:flex; align-items:center; gap:12px; flex-wrap:wrap; padding:20px 0 14px; border-bottom:1px solid var(--border); }
+    .bar .file { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; color:var(--muted); overflow-wrap:anywhere; }
+    article.markdown-body { max-width:900px; margin:26px auto 60px; padding:0 6px; }
+    article.markdown-body img { max-width:100%; }
+    article.markdown-body pre { background:var(--bg); }
+    .loading { color:var(--muted); font-size:13px; padding:30px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="bar">
+      <a class="btn" href="index.html">← 返回知识门户</a>
+      <span id="file" class="file"></span>
+      <a id="github" class="btn" target="_blank" rel="noopener noreferrer" href="#">在 GitHub 查看 ↗</a>
+    </div>
+    <article id="content" class="markdown-body">
+      <p class="loading">正在加载文档…</p>
+    </article>
+  </div>
+
+  <script src="assets/vendor/marked.min.js"></script>
+  <script src="assets/vendor/highlight.min.js"></script>
+  <script>
+  (function () {
+    'use strict';
+
+    var content = document.getElementById('content');
+    var raw = new URLSearchParams(location.search).get('p') || '';
+
+    function encodeSegments(p) {
+      return p.split('/').map(function (s) { return s ? encodeURIComponent(s) : ''; }).join('/');
+    }
+
+    function resolveUrl(value, baseDir) {
+      try {
+        var base = 'https://placeholder.local/' + (baseDir ? encodeSegments(baseDir) + '/' : '');
+        var u = new URL(value, base);
+        if (u.host !== 'placeholder.local') return value;
+
+        var path = decodeURIComponent(u.pathname.replace(/^\//, ''));
+        if (/\.md$/i.test(path)) {
+          return 'md.html?p=' + encodeURIComponent(path) + u.hash;
+        }
+        return u.pathname.replace(/^\//, '') + u.search + u.hash;
+      } catch (e) {
+        return value;
+      }
+    }
+
+    if (!raw) {
+      content.textContent = '缺少文件参数。';
+      return;
+    }
+
+    var segs = raw.split('/').map(function (s) { return encodeURIComponent(s); }).join('/');
+    var dir = raw.indexOf('/') >= 0 ? raw.slice(0, raw.lastIndexOf('/')) : '';
+    document.getElementById('file').textContent = raw;
+    document.getElementById('github').href = 'https://github.com/SanMaoFan/code-record/blob/main/' + segs;
+
+    fetch(segs, { cache: 'no-store' })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.text();
+      })
+      .then(function (text) {
+        var html = marked.parse(text);
+        var doc = new DOMParser().parseFromString(html, 'text/html');
+
+        doc.querySelectorAll('img[src], a[href]').forEach(function (el) {
+          var attr = el.tagName === 'IMG' ? 'src' : 'href';
+          var value = el.getAttribute(attr);
+          if (!value || /^(https?:|data:|mailto:|#)/i.test(value)) return;
+          el.setAttribute(attr, resolveUrl(value, dir));
+        });
+
+        content.innerHTML = doc.body.innerHTML;
+        content.querySelectorAll('pre code').forEach(function (block) {
+          try { hljs.highlightElement(block); } catch (e) { /* 未知语言保持原样 */ }
+        });
+        content.querySelectorAll('h2, h3, h4').forEach(function (h) {
+          h.style.scrollMarginTop = '70px';
+        });
+        document.title = (doc.querySelector('h1') ? doc.querySelector('h1').textContent : '文档') + ' · code-record';
+      })
+      .catch(function (err) {
+        content.textContent = '无法加载文档（' + err.message + '）。请通过 GitHub Pages 地址访问，或点击上方 GitHub 链接查看。';
+      });
+  })();
+  </script>
+</body>
+</html>

@@ -1,11 +1,4 @@
 title: code-record
-description: 个人知识记录：CSS 动效、开发技巧、踩坑等笔记
-theme: jekyll-theme-minimal
+description: 个人知识记录：CSS 动效、开发技巧、插件源码、算法与踩坑笔记
 url: https://sanmaofan.github.io
 baseurl: /code-record
-exclude:
-  - tools
-  # 这两篇笔记含有 React JSX 的 {{ }} 写法，会被 Jekyll 当作 Liquid 标签解析，导致构建失败。
-  # 门户中已改为通过 view.html 展示原文。
-  - "bug/ProTable设置多列并使用勾选框时,勾选会卡顿/README.md"
-  - "bug/ProFormDateRangePicker在DrawerForm中显示不全/README.md"

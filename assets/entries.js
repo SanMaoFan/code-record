@@ -1,5 +1,5 @@
 // 由 tools/gen-portal.js 自动生成，请勿手工编辑。
-// 生成时间：2026-12-11T13:55:32.407Z
+// 生成时间：2026-12-11T15:06:17.896Z
 window.PORTAL_ENTRIES = [
   {
     "title": "js 大整数相加",
@@ -140,7 +140,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "如何让文件连接在浏览器中打开时不是预览，而是直接下载",
     "category": "skill",
-    "href": "skill/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6/index.md",
+    "href": "md.html?p=skill%2F%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6%2Findex.md",
     "kind": "doc",
     "path": "skill/直接下载文件/index.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6/index.md"
@@ -156,7 +156,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "使用 js 调用摄像头拍照",
     "category": "skill",
-    "href": "skill/%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7/README.md",
+    "href": "md.html?p=skill%2F%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7%2FREADME.md",
     "kind": "note",
     "path": "skill/使用js调用摄像头拍照/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7/README.md"
@@ -212,7 +212,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "ESP32以及expressJs连接EMQ X线上MQTT服务",
     "category": "skill",
-    "href": "skill/ESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1/README.md",
+    "href": "md.html?p=skill%2FESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1%2FREADME.md",
     "kind": "note",
     "path": "skill/ESP32以及expressJs连接EMQ-X线上MQTT服务/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/ESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1/README.md"
@@ -220,7 +220,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "使用ngrok实现内网穿透",
     "category": "skill",
-    "href": "skill/%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F/README.md",
+    "href": "md.html?p=skill%2F%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F%2FREADME.md",
     "kind": "note",
     "path": "skill/使用ngrok实现内网穿透/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F/README.md"
@@ -228,7 +228,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "关于ESP32通过MQTT控制电机的代码",
     "category": "skill",
-    "href": "skill/%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81/README.md",
+    "href": "md.html?p=skill%2F%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81%2FREADME.md",
     "kind": "note",
     "path": "skill/关于ESP32通过MQTT控制电机的代码/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81/README.md"
@@ -244,7 +244,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "在 chrome 控制台输入 console.log 无任何输出",
     "category": "skill",
-    "href": "skill/%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA/README.md",
+    "href": "md.html?p=skill%2F%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA%2FREADME.md",
     "kind": "note",
     "path": "skill/在chrome控制台输入console.log无任何输出/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA/README.md"
@@ -252,7 +252,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "JSON 转换中的精度问题",
     "category": "skill",
-    "href": "skill/JSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98/README.md",
+    "href": "md.html?p=skill%2FJSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98%2FREADME.md",
     "kind": "note",
     "path": "skill/JSON转换中的精度问题/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/JSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98/README.md"
@@ -260,7 +260,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "nvm使用nvm ls available显示空列表",
     "category": "skill",
-    "href": "skill/nvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8/README.md",
+    "href": "md.html?p=skill%2Fnvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8%2FREADME.md",
     "kind": "note",
     "path": "skill/nvm使用nvm-ls-available显示空列表/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/nvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8/README.md"
@@ -268,7 +268,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "DiskGenius 扩容硬盘时，硬盘显示加密并不可操作",
     "category": "skill",
-    "href": "skill/DiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C/README.md",
+    "href": "md.html?p=skill%2FDiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C%2FREADME.md",
     "kind": "note",
     "path": "skill/DiskGenius扩容硬盘时，硬盘显示加密并不可操作/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/DiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C/README.md"
@@ -276,7 +276,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "node自带的sqlite发生Error: statement has been finalized",
     "category": "skill",
-    "href": "skill/node%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized/README.md",
+    "href": "md.html?p=skill%2Fnode%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized%2FREADME.md",
     "kind": "note",
     "path": "skill/node自带的sqlite发生Error_statement_has_been_finalized/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/node%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized/README.md"
@@ -476,7 +476,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "闭包",
     "category": "learning",
-    "href": "learning/%E9%97%AD%E5%8C%85/README.md",
+    "href": "md.html?p=learning%2F%E9%97%AD%E5%8C%85%2FREADME.md",
     "kind": "note",
     "path": "learning/闭包/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E9%97%AD%E5%8C%85/README.md"
@@ -484,7 +484,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "入门 MCP",
     "category": "learning",
-    "href": "learning/%E5%85%A5%E9%97%A8MCP/README.md",
+    "href": "md.html?p=learning%2F%E5%85%A5%E9%97%A8MCP%2FREADME.md",
     "kind": "note",
     "path": "learning/入门MCP/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E5%85%A5%E9%97%A8MCP/README.md"
@@ -492,7 +492,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "如何将 class 转化为 function",
     "category": "learning",
-    "href": "learning/%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction/README.md",
+    "href": "md.html?p=learning%2F%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction%2FREADME.md",
     "kind": "note",
     "path": "learning/如何将class转化为function/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E5%A6%82%E4%BD%95%E5%B0%86class%E8%BD%AC%E5%8C%96%E4%B8%BAfunction/README.md"
@@ -500,7 +500,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "Elasticsearch入门",
     "category": "learning",
-    "href": "learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md",
+    "href": "md.html?p=learning%2FElasticsearch%E5%85%A5%E9%97%A8%2FREADME.md",
     "kind": "note",
     "path": "learning/Elasticsearch入门/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md"
@@ -532,7 +532,7 @@ window.PORTAL_ENTRIES = [
   {
     "title": "only-allow",
     "category": "plugins",
-    "href": "plugins/only-allow/README.md",
+    "href": "md.html?p=plugins%2Fonly-allow%2FREADME.md",
     "kind": "note",
     "path": "plugins/only-allow/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/plugins/only-allow/README.md"
@@ -636,15 +636,15 @@ window.PORTAL_ENTRIES = [
   {
     "title": "ProFormDateRangePicker 在 DrawerForm 中显示不全",
     "category": "bug",
-    "href": "view.html?p=bug%2FProFormDateRangePicker%E5%9C%A8DrawerForm%E4%B8%AD%E6%98%BE%E7%A4%BA%E4%B8%8D%E5%85%A8%2FREADME.md",
-    "kind": "code",
+    "href": "md.html?p=bug%2FProFormDateRangePicker%E5%9C%A8DrawerForm%E4%B8%AD%E6%98%BE%E7%A4%BA%E4%B8%8D%E5%85%A8%2FREADME.md",
+    "kind": "note",
     "path": "bug/ProFormDateRangePicker在DrawerForm中显示不全/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/bug/ProFormDateRangePicker%E5%9C%A8DrawerForm%E4%B8%AD%E6%98%BE%E7%A4%BA%E4%B8%8D%E5%85%A8/README.md"
   },
   {
     "title": "用 ProFormSelect 配和 request 属性以及 showSearch 属性使用时可能出现多次搜索",
     "category": "bug",
-    "href": "bug/%E7%94%A8ProFormSelect%E9%85%8D%E5%92%8Crequest%E5%B1%9E%E6%80%A7%E4%BB%A5%E5%8F%8AshowSearch%E5%B1%9E%E6%80%A7%E4%BD%BF%E7%94%A8%E6%97%B6%E5%8F%AF%E8%83%BD%E5%87%BA%E7%8E%B0%E5%A4%9A%E6%AC%A1%E6%90%9C%E7%B4%A2/README.md",
+    "href": "md.html?p=bug%2F%E7%94%A8ProFormSelect%E9%85%8D%E5%92%8Crequest%E5%B1%9E%E6%80%A7%E4%BB%A5%E5%8F%8AshowSearch%E5%B1%9E%E6%80%A7%E4%BD%BF%E7%94%A8%E6%97%B6%E5%8F%AF%E8%83%BD%E5%87%BA%E7%8E%B0%E5%A4%9A%E6%AC%A1%E6%90%9C%E7%B4%A2%2FREADME.md",
     "kind": "note",
     "path": "bug/用ProFormSelect配和request属性以及showSearch属性使用时可能出现多次搜索/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/bug/%E7%94%A8ProFormSelect%E9%85%8D%E5%92%8Crequest%E5%B1%9E%E6%80%A7%E4%BB%A5%E5%8F%8AshowSearch%E5%B1%9E%E6%80%A7%E4%BD%BF%E7%94%A8%E6%97%B6%E5%8F%AF%E8%83%BD%E5%87%BA%E7%8E%B0%E5%A4%9A%E6%AC%A1%E6%90%9C%E7%B4%A2/README.md"
@@ -652,15 +652,15 @@ window.PORTAL_ENTRIES = [
   {
     "title": "用 @ant-design/pro-components 依赖中的 ProTable 组件开发时，如果列过多，并要使用勾选框时，其勾选过程中会卡顿并过慢",
     "category": "bug",
-    "href": "view.html?p=bug%2FProTable%E8%AE%BE%E7%BD%AE%E5%A4%9A%E5%88%97%E5%B9%B6%E4%BD%BF%E7%94%A8%E5%8B%BE%E9%80%89%E6%A1%86%E6%97%B6%2C%E5%8B%BE%E9%80%89%E4%BC%9A%E5%8D%A1%E9%A1%BF%2FREADME.md",
-    "kind": "code",
+    "href": "md.html?p=bug%2FProTable%E8%AE%BE%E7%BD%AE%E5%A4%9A%E5%88%97%E5%B9%B6%E4%BD%BF%E7%94%A8%E5%8B%BE%E9%80%89%E6%A1%86%E6%97%B6%2C%E5%8B%BE%E9%80%89%E4%BC%9A%E5%8D%A1%E9%A1%BF%2FREADME.md",
+    "kind": "note",
     "path": "bug/ProTable设置多列并使用勾选框时,勾选会卡顿/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/bug/ProTable%E8%AE%BE%E7%BD%AE%E5%A4%9A%E5%88%97%E5%B9%B6%E4%BD%BF%E7%94%A8%E5%8B%BE%E9%80%89%E6%A1%86%E6%97%B6%2C%E5%8B%BE%E9%80%89%E4%BC%9A%E5%8D%A1%E9%A1%BF/README.md"
   },
   {
     "title": "react-native 中使用路径别名 @ 代替 src",
     "category": "bug",
-    "href": "bug/react-native%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%B7%AF%E5%BE%84%E5%88%AB%E5%90%8D%40%E4%BB%A3%E6%9B%BFsrc/README.md",
+    "href": "md.html?p=bug%2Freact-native%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%B7%AF%E5%BE%84%E5%88%AB%E5%90%8D%40%E4%BB%A3%E6%9B%BFsrc%2FREADME.md",
     "kind": "note",
     "path": "bug/react-native中使用路径别名@代替src/README.md",
     "github": "https://github.com/SanMaoFan/code-record/tree/main/bug/react-native%E4%B8%AD%E4%BD%BF%E7%94%A8%E8%B7%AF%E5%BE%84%E5%88%AB%E5%90%8D%40%E4%BB%A3%E6%9B%BFsrc/README.md"
@@ -700,10 +700,10 @@ window.PORTAL_ENTRIES = [
 ];
 window.PORTAL_META = {
   "counts": {
-    "code": 37,
+    "code": 35,
     "demo": 33,
     "doc": 1,
-    "note": 16
+    "note": 18
   },
   "categories": [
     "skill",
