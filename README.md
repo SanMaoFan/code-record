@@ -88,6 +88,7 @@
 - [入门 MCP](/learning/入门MCP/)
 - [如何将 class 转化为 function](/learning/如何将class转化为function/)
 - [Elasticsearch入门](/learning/Elasticsearch入门/)
+- [一个组件拿到 275+ 种文件预览能力](/learning/一个组件拿到275+种文件预览能力——open-file-viewer)
 
 ### plugins
 
