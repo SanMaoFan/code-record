@@ -1,285 +1,277 @@
 // 由 tools/gen-portal.js 自动生成，请勿手工编辑。
-// 生成时间：2026-12-11T15:06:17.896Z
+// 生成时间：2026-12-17T14:59:15.560Z
 window.PORTAL_ENTRIES = [
   {
     "title": "js 大整数相加",
-    "category": "skill",
-    "href": "view.html?p=skill%2Fjs%E5%A4%A7%E6%95%B4%E6%95%B0%E7%9B%B8%E5%8A%A0%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2Fjs%E5%A4%A7%E6%95%B4%E6%95%B0%E7%9B%B8%E5%8A%A0%2Findex.js",
     "kind": "code",
-    "path": "skill/js大整数相加/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/js%E5%A4%A7%E6%95%B4%E6%95%B0%E7%9B%B8%E5%8A%A0/index.js"
+    "path": "technique/js大整数相加/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/js%E5%A4%A7%E6%95%B4%E6%95%B0%E7%9B%B8%E5%8A%A0/index.js"
   },
   {
     "title": "任务队列的中断和恢复",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97%E7%9A%84%E4%B8%AD%E6%96%AD%E5%92%8C%E6%81%A2%E5%A4%8D%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97%E7%9A%84%E4%B8%AD%E6%96%AD%E5%92%8C%E6%81%A2%E5%A4%8D%2Findex.js",
     "kind": "code",
-    "path": "skill/任务队列的中断和恢复/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97%E7%9A%84%E4%B8%AD%E6%96%AD%E5%92%8C%E6%81%A2%E5%A4%8D/index.js"
+    "path": "technique/任务队列的中断和恢复/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97%E7%9A%84%E4%B8%AD%E6%96%AD%E5%92%8C%E6%81%A2%E5%A4%8D/index.js"
   },
   {
     "title": "数组合并、扁平化、去重、取余排列",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E6%95%B0%E7%BB%84%E5%90%88%E5%B9%B6%E3%80%81%E6%89%81%E5%B9%B3%E5%8C%96%E3%80%81%E5%8E%BB%E9%87%8D%E3%80%81%E5%8F%96%E4%BD%99%E6%8E%92%E5%88%97%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E6%95%B0%E7%BB%84%E5%90%88%E5%B9%B6%E3%80%81%E6%89%81%E5%B9%B3%E5%8C%96%E3%80%81%E5%8E%BB%E9%87%8D%E3%80%81%E5%8F%96%E4%BD%99%E6%8E%92%E5%88%97%2Findex.js",
     "kind": "code",
-    "path": "skill/数组合并、扁平化、去重、取余排列/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E6%95%B0%E7%BB%84%E5%90%88%E5%B9%B6%E3%80%81%E6%89%81%E5%B9%B3%E5%8C%96%E3%80%81%E5%8E%BB%E9%87%8D%E3%80%81%E5%8F%96%E4%BD%99%E6%8E%92%E5%88%97/index.js"
+    "path": "technique/数组合并、扁平化、去重、取余排列/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E6%95%B0%E7%BB%84%E5%90%88%E5%B9%B6%E3%80%81%E6%89%81%E5%B9%B3%E5%8C%96%E3%80%81%E5%8E%BB%E9%87%8D%E3%80%81%E5%8F%96%E4%BD%99%E6%8E%92%E5%88%97/index.js"
   },
   {
     "title": "触发迅雷下载",
-    "category": "skill",
-    "href": "skill/%E8%A7%A6%E5%8F%91%E8%BF%85%E9%9B%B7%E4%B8%8B%E8%BD%BD/",
+    "category": "technique",
+    "href": "technique/%E8%A7%A6%E5%8F%91%E8%BF%85%E9%9B%B7%E4%B8%8B%E8%BD%BD/",
     "kind": "demo",
-    "path": "skill/触发迅雷下载/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E8%A7%A6%E5%8F%91%E8%BF%85%E9%9B%B7%E4%B8%8B%E8%BD%BD/index.html"
+    "path": "technique/触发迅雷下载/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E8%A7%A6%E5%8F%91%E8%BF%85%E9%9B%B7%E4%B8%8B%E8%BD%BD/index.html"
   },
   {
     "title": "设置请求的重试次数",
-    "category": "skill",
-    "href": "skill/%E8%AE%BE%E7%BD%AE%E8%AF%B7%E6%B1%82%E7%9A%84%E9%87%8D%E8%AF%95%E6%AC%A1%E6%95%B0/",
+    "category": "technique",
+    "href": "technique/%E8%AE%BE%E7%BD%AE%E8%AF%B7%E6%B1%82%E7%9A%84%E9%87%8D%E8%AF%95%E6%AC%A1%E6%95%B0/",
     "kind": "demo",
-    "path": "skill/设置请求的重试次数/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E8%AE%BE%E7%BD%AE%E8%AF%B7%E6%B1%82%E7%9A%84%E9%87%8D%E8%AF%95%E6%AC%A1%E6%95%B0/index.html"
+    "path": "technique/设置请求的重试次数/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E8%AE%BE%E7%BD%AE%E8%AF%B7%E6%B1%82%E7%9A%84%E9%87%8D%E8%AF%95%E6%AC%A1%E6%95%B0/index.html"
   },
   {
     "title": "链式调用与延迟执行",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E4%B8%8E%E5%BB%B6%E8%BF%9F%E6%89%A7%E8%A1%8C%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E4%B8%8E%E5%BB%B6%E8%BF%9F%E6%89%A7%E8%A1%8C%2Findex.js",
     "kind": "code",
-    "path": "skill/链式调用与延迟执行/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E4%B8%8E%E5%BB%B6%E8%BF%9F%E6%89%A7%E8%A1%8C/index.js"
+    "path": "technique/链式调用与延迟执行/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E9%93%BE%E5%BC%8F%E8%B0%83%E7%94%A8%E4%B8%8E%E5%BB%B6%E8%BF%9F%E6%89%A7%E8%A1%8C/index.js"
   },
   {
     "title": "防止中文输入法导致的高频事件",
-    "category": "skill",
-    "href": "skill/%E9%98%B2%E6%AD%A2%E4%B8%AD%E6%96%87%E8%BE%93%E5%85%A5%E6%B3%95%E5%AF%BC%E8%87%B4%E7%9A%84%E9%AB%98%E9%A2%91%E4%BA%8B%E4%BB%B6/",
+    "category": "technique",
+    "href": "technique/%E9%98%B2%E6%AD%A2%E4%B8%AD%E6%96%87%E8%BE%93%E5%85%A5%E6%B3%95%E5%AF%BC%E8%87%B4%E7%9A%84%E9%AB%98%E9%A2%91%E4%BA%8B%E4%BB%B6/",
     "kind": "demo",
-    "path": "skill/防止中文输入法导致的高频事件/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E9%98%B2%E6%AD%A2%E4%B8%AD%E6%96%87%E8%BE%93%E5%85%A5%E6%B3%95%E5%AF%BC%E8%87%B4%E7%9A%84%E9%AB%98%E9%A2%91%E4%BA%8B%E4%BB%B6/index.html"
+    "path": "technique/防止中文输入法导致的高频事件/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E9%98%B2%E6%AD%A2%E4%B8%AD%E6%96%87%E8%BE%93%E5%85%A5%E6%B3%95%E5%AF%BC%E8%87%B4%E7%9A%84%E9%AB%98%E9%A2%91%E4%BA%8B%E4%BB%B6/index.html"
   },
   {
     "title": "消除代码异步性",
-    "category": "skill",
-    "href": "skill/%E6%B6%88%E9%99%A4%E4%BB%A3%E7%A0%81%E5%BC%82%E6%AD%A5%E6%80%A7/",
+    "category": "technique",
+    "href": "technique/%E6%B6%88%E9%99%A4%E4%BB%A3%E7%A0%81%E5%BC%82%E6%AD%A5%E6%80%A7/",
     "kind": "demo",
-    "path": "skill/消除代码异步性/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E6%B6%88%E9%99%A4%E4%BB%A3%E7%A0%81%E5%BC%82%E6%AD%A5%E6%80%A7/index.html"
+    "path": "technique/消除代码异步性/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E6%B6%88%E9%99%A4%E4%BB%A3%E7%A0%81%E5%BC%82%E6%AD%A5%E6%80%A7/index.html"
   },
   {
     "title": "二进制上传文件",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6%2Findex.js",
     "kind": "code",
-    "path": "skill/二进制上传文件/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6/index.js"
+    "path": "technique/二进制上传文件/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BA%8C%E8%BF%9B%E5%88%B6%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6/index.js"
   },
   {
     "title": "并发任务控制",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E5%B9%B6%E5%8F%91%E4%BB%BB%E5%8A%A1%E6%8E%A7%E5%88%B6%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E5%B9%B6%E5%8F%91%E4%BB%BB%E5%8A%A1%E6%8E%A7%E5%88%B6%2Findex.js",
     "kind": "code",
-    "path": "skill/并发任务控制/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%B9%B6%E5%8F%91%E4%BB%BB%E5%8A%A1%E6%8E%A7%E5%88%B6/index.js"
+    "path": "technique/并发任务控制/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E5%B9%B6%E5%8F%91%E4%BB%BB%E5%8A%A1%E6%8E%A7%E5%88%B6/index.js"
   },
   {
     "title": "根据树对象生成树结构内容的文档",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E6%A0%B9%E6%8D%AE%E6%A0%91%E5%AF%B9%E8%B1%A1%E7%94%9F%E6%88%90%E6%A0%91%E7%BB%93%E6%9E%84%E5%86%85%E5%AE%B9%E7%9A%84%E6%96%87%E6%A1%A3%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E6%A0%B9%E6%8D%AE%E6%A0%91%E5%AF%B9%E8%B1%A1%E7%94%9F%E6%88%90%E6%A0%91%E7%BB%93%E6%9E%84%E5%86%85%E5%AE%B9%E7%9A%84%E6%96%87%E6%A1%A3%2Findex.js",
     "kind": "code",
-    "path": "skill/根据树对象生成树结构内容的文档/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E6%A0%B9%E6%8D%AE%E6%A0%91%E5%AF%B9%E8%B1%A1%E7%94%9F%E6%88%90%E6%A0%91%E7%BB%93%E6%9E%84%E5%86%85%E5%AE%B9%E7%9A%84%E6%96%87%E6%A1%A3/index.js"
+    "path": "technique/根据树对象生成树结构内容的文档/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E6%A0%B9%E6%8D%AE%E6%A0%91%E5%AF%B9%E8%B1%A1%E7%94%9F%E6%88%90%E6%A0%91%E7%BB%93%E6%9E%84%E5%86%85%E5%AE%B9%E7%9A%84%E6%96%87%E6%A1%A3/index.js"
   },
   {
     "title": "数组或对象转树形数据的方案",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E6%95%B0%E7%BB%84%E6%88%96%E5%AF%B9%E8%B1%A1%E8%BD%AC%E6%A0%91%E5%BD%A2%E6%95%B0%E6%8D%AE%E7%9A%84%E6%96%B9%E6%A1%88%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E6%95%B0%E7%BB%84%E6%88%96%E5%AF%B9%E8%B1%A1%E8%BD%AC%E6%A0%91%E5%BD%A2%E6%95%B0%E6%8D%AE%E7%9A%84%E6%96%B9%E6%A1%88%2Findex.js",
     "kind": "code",
-    "path": "skill/数组或对象转树形数据的方案/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E6%95%B0%E7%BB%84%E6%88%96%E5%AF%B9%E8%B1%A1%E8%BD%AC%E6%A0%91%E5%BD%A2%E6%95%B0%E6%8D%AE%E7%9A%84%E6%96%B9%E6%A1%88/index.js"
+    "path": "technique/数组或对象转树形数据的方案/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E6%95%B0%E7%BB%84%E6%88%96%E5%AF%B9%E8%B1%A1%E8%BD%AC%E6%A0%91%E5%BD%A2%E6%95%B0%E6%8D%AE%E7%9A%84%E6%96%B9%E6%A1%88/index.js"
   },
   {
     "title": "纯前端实现图片压缩",
-    "category": "skill",
-    "href": "skill/%E7%BA%AF%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%8E%8B%E7%BC%A9/",
+    "category": "technique",
+    "href": "technique/%E7%BA%AF%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%8E%8B%E7%BC%A9/",
     "kind": "demo",
-    "path": "skill/纯前端实现图片压缩/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E7%BA%AF%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%8E%8B%E7%BC%A9/index.html"
+    "path": "technique/纯前端实现图片压缩/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E7%BA%AF%E5%89%8D%E7%AB%AF%E5%AE%9E%E7%8E%B0%E5%9B%BE%E7%89%87%E5%8E%8B%E7%BC%A9/index.html"
   },
   {
     "title": "前端防水印篡改-vue3",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E5%89%8D%E7%AB%AF%E9%98%B2%E6%B0%B4%E5%8D%B0%E7%AF%A1%E6%94%B9-vue3%2Findex.vue",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E5%89%8D%E7%AB%AF%E9%98%B2%E6%B0%B4%E5%8D%B0%E7%AF%A1%E6%94%B9-vue3%2Findex.vue",
     "kind": "code",
-    "path": "skill/前端防水印篡改-vue3/index.vue",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%89%8D%E7%AB%AF%E9%98%B2%E6%B0%B4%E5%8D%B0%E7%AF%A1%E6%94%B9-vue3/index.vue"
-  },
-  {
-    "title": "算法-二分查找",
-    "category": "skill",
-    "href": "view.html?p=algorithm%2F%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E6%B3%95%2Findex.js",
-    "kind": "code",
-    "path": "algorithm/二分查找法/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/algorithm/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE%E6%B3%95/index.js"
+    "path": "technique/前端防水印篡改-vue3/index.vue",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E5%89%8D%E7%AB%AF%E9%98%B2%E6%B0%B4%E5%8D%B0%E7%AF%A1%E6%94%B9-vue3/index.vue"
   },
   {
     "title": "打发时间--将相同类型数据归为一类",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E6%89%93%E5%8F%91%E6%97%B6%E9%97%B4--%E5%B0%86%E7%9B%B8%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BD%92%E4%B8%BA%E4%B8%80%E7%B1%BB%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E6%89%93%E5%8F%91%E6%97%B6%E9%97%B4--%E5%B0%86%E7%9B%B8%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BD%92%E4%B8%BA%E4%B8%80%E7%B1%BB%2Findex.js",
     "kind": "code",
-    "path": "skill/打发时间--将相同类型数据归为一类/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E6%89%93%E5%8F%91%E6%97%B6%E9%97%B4--%E5%B0%86%E7%9B%B8%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BD%92%E4%B8%BA%E4%B8%80%E7%B1%BB/index.js"
+    "path": "technique/打发时间--将相同类型数据归为一类/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E6%89%93%E5%8F%91%E6%97%B6%E9%97%B4--%E5%B0%86%E7%9B%B8%E5%90%8C%E7%B1%BB%E5%9E%8B%E6%95%B0%E6%8D%AE%E5%BD%92%E4%B8%BA%E4%B8%80%E7%B1%BB/index.js"
   },
   {
     "title": "使用 Promise 模拟浏览器控制并发请求",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E4%BD%BF%E7%94%A8Promise%E6%A8%A1%E6%8B%9F%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8E%A7%E5%88%B6%E5%B9%B6%E5%8F%91%E8%AF%B7%E6%B1%82%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E4%BD%BF%E7%94%A8Promise%E6%A8%A1%E6%8B%9F%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8E%A7%E5%88%B6%E5%B9%B6%E5%8F%91%E8%AF%B7%E6%B1%82%2Findex.js",
     "kind": "code",
-    "path": "skill/使用Promise模拟浏览器控制并发请求/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8Promise%E6%A8%A1%E6%8B%9F%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8E%A7%E5%88%B6%E5%B9%B6%E5%8F%91%E8%AF%B7%E6%B1%82/index.js"
+    "path": "technique/使用Promise模拟浏览器控制并发请求/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8Promise%E6%A8%A1%E6%8B%9F%E6%B5%8F%E8%A7%88%E5%99%A8%E6%8E%A7%E5%88%B6%E5%B9%B6%E5%8F%91%E8%AF%B7%E6%B1%82/index.js"
   },
   {
     "title": "如何让文件连接在浏览器中打开时不是预览，而是直接下载",
-    "category": "skill",
-    "href": "md.html?p=skill%2F%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6%2Findex.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2F%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6%2Findex.md",
     "kind": "doc",
-    "path": "skill/直接下载文件/index.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6/index.md"
+    "path": "technique/直接下载文件/index.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD%E6%96%87%E4%BB%B6/index.md"
   },
   {
     "title": "使用 ant-design 时，将所有 icon 展示在下拉框中",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E4%BD%BF%E7%94%A8ant-design%E6%97%B6%EF%BC%8C%E5%B0%86%E6%89%80%E6%9C%89icon%E5%B1%95%E7%A4%BA%E5%9C%A8%E4%B8%8B%E6%8B%89%E6%A1%86%E4%B8%AD%2Findex.tsx",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E4%BD%BF%E7%94%A8ant-design%E6%97%B6%EF%BC%8C%E5%B0%86%E6%89%80%E6%9C%89icon%E5%B1%95%E7%A4%BA%E5%9C%A8%E4%B8%8B%E6%8B%89%E6%A1%86%E4%B8%AD%2Findex.tsx",
     "kind": "code",
-    "path": "skill/使用ant-design时，将所有icon展示在下拉框中/index.tsx",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8ant-design%E6%97%B6%EF%BC%8C%E5%B0%86%E6%89%80%E6%9C%89icon%E5%B1%95%E7%A4%BA%E5%9C%A8%E4%B8%8B%E6%8B%89%E6%A1%86%E4%B8%AD/index.tsx"
+    "path": "technique/使用ant-design时，将所有icon展示在下拉框中/index.tsx",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8ant-design%E6%97%B6%EF%BC%8C%E5%B0%86%E6%89%80%E6%9C%89icon%E5%B1%95%E7%A4%BA%E5%9C%A8%E4%B8%8B%E6%8B%89%E6%A1%86%E4%B8%AD/index.tsx"
   },
   {
     "title": "使用 js 调用摄像头拍照",
-    "category": "skill",
-    "href": "md.html?p=skill%2F%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2F%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7%2FREADME.md",
     "kind": "note",
-    "path": "skill/使用js调用摄像头拍照/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7/README.md"
+    "path": "technique/使用js调用摄像头拍照/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8js%E8%B0%83%E7%94%A8%E6%91%84%E5%83%8F%E5%A4%B4%E6%8B%8D%E7%85%A7/README.md"
   },
   {
     "title": "手部识别和追踪效果",
-    "category": "skill",
-    "href": "skill/%E6%89%8B%E9%83%A8%E8%AF%86%E5%88%AB%E5%92%8C%E8%BF%BD%E8%B8%AA%E7%89%B9%E6%95%88/",
+    "category": "technique",
+    "href": "technique/%E6%89%8B%E9%83%A8%E8%AF%86%E5%88%AB%E5%92%8C%E8%BF%BD%E8%B8%AA%E7%89%B9%E6%95%88/",
     "kind": "demo",
-    "path": "skill/手部识别和追踪特效/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E6%89%8B%E9%83%A8%E8%AF%86%E5%88%AB%E5%92%8C%E8%BF%BD%E8%B8%AA%E7%89%B9%E6%95%88/index.html"
+    "path": "technique/手部识别和追踪特效/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E6%89%8B%E9%83%A8%E8%AF%86%E5%88%AB%E5%92%8C%E8%BF%BD%E8%B8%AA%E7%89%B9%E6%95%88/index.html"
   },
   {
     "title": "使用浏览器 TTS 朗读文本",
-    "category": "skill",
-    "href": "skill/%E4%BD%BF%E7%94%A8%E6%B5%8F%E8%A7%88%E5%99%A8TTS%E6%9C%97%E8%AF%BB%E6%96%87%E6%9C%AC/",
+    "category": "technique",
+    "href": "technique/%E4%BD%BF%E7%94%A8%E6%B5%8F%E8%A7%88%E5%99%A8TTS%E6%9C%97%E8%AF%BB%E6%96%87%E6%9C%AC/",
     "kind": "demo",
-    "path": "skill/使用浏览器TTS朗读文本/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8%E6%B5%8F%E8%A7%88%E5%99%A8TTS%E6%9C%97%E8%AF%BB%E6%96%87%E6%9C%AC/index.html"
+    "path": "technique/使用浏览器TTS朗读文本/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8%E6%B5%8F%E8%A7%88%E5%99%A8TTS%E6%9C%97%E8%AF%BB%E6%96%87%E6%9C%AC/index.html"
   },
   {
     "title": "使用 nodejs 批量下载 gitee 仓库",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E4%BD%BF%E7%94%A8nodejs%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BDgitee%E4%BB%93%E5%BA%93%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E4%BD%BF%E7%94%A8nodejs%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BDgitee%E4%BB%93%E5%BA%93%2Findex.js",
     "kind": "code",
-    "path": "skill/使用nodejs批量下载gitee仓库/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8nodejs%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BDgitee%E4%BB%93%E5%BA%93/index.js"
+    "path": "technique/使用nodejs批量下载gitee仓库/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8nodejs%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BDgitee%E4%BB%93%E5%BA%93/index.js"
   },
   {
     "title": "基于 Calibre 的电子书转换功能",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E5%9F%BA%E4%BA%8ECalibre%E7%9A%84%E7%94%B5%E5%AD%90%E4%B9%A6%E8%BD%AC%E6%8D%A2%E5%8A%9F%E8%83%BD%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E5%9F%BA%E4%BA%8ECalibre%E7%9A%84%E7%94%B5%E5%AD%90%E4%B9%A6%E8%BD%AC%E6%8D%A2%E5%8A%9F%E8%83%BD%2Findex.js",
     "kind": "code",
-    "path": "skill/基于Calibre的电子书转换功能/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%9F%BA%E4%BA%8ECalibre%E7%9A%84%E7%94%B5%E5%AD%90%E4%B9%A6%E8%BD%AC%E6%8D%A2%E5%8A%9F%E8%83%BD/index.js"
+    "path": "technique/基于Calibre的电子书转换功能/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E5%9F%BA%E4%BA%8ECalibre%E7%9A%84%E7%94%B5%E5%AD%90%E4%B9%A6%E8%BD%AC%E6%8D%A2%E5%8A%9F%E8%83%BD/index.js"
   },
   {
     "title": "react-native 获取状态栏高度",
-    "category": "skill",
-    "href": "view.html?p=skill%2Freact-native%E8%8E%B7%E5%8F%96%E7%8A%B6%E6%80%81%E6%A0%8F%E9%AB%98%E5%BA%A6%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2Freact-native%E8%8E%B7%E5%8F%96%E7%8A%B6%E6%80%81%E6%A0%8F%E9%AB%98%E5%BA%A6%2Findex.js",
     "kind": "code",
-    "path": "skill/react-native获取状态栏高度/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/react-native%E8%8E%B7%E5%8F%96%E7%8A%B6%E6%80%81%E6%A0%8F%E9%AB%98%E5%BA%A6/index.js"
+    "path": "technique/react-native获取状态栏高度/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/react-native%E8%8E%B7%E5%8F%96%E7%8A%B6%E6%80%81%E6%A0%8F%E9%AB%98%E5%BA%A6/index.js"
   },
   {
     "title": "关于 canvas 实现签名和导出图片功能",
-    "category": "skill",
-    "href": "skill/%E5%85%B3%E4%BA%8Ecanvas%E5%AE%9E%E7%8E%B0%E7%AD%BE%E5%90%8D%E5%92%8C%E5%AF%BC%E5%87%BA%E5%9B%BE%E7%89%87%E5%8A%9F%E8%83%BD/",
+    "category": "technique",
+    "href": "technique/%E5%85%B3%E4%BA%8Ecanvas%E5%AE%9E%E7%8E%B0%E7%AD%BE%E5%90%8D%E5%92%8C%E5%AF%BC%E5%87%BA%E5%9B%BE%E7%89%87%E5%8A%9F%E8%83%BD/",
     "kind": "demo",
-    "path": "skill/关于canvas实现签名和导出图片功能/index.html",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%85%B3%E4%BA%8Ecanvas%E5%AE%9E%E7%8E%B0%E7%AD%BE%E5%90%8D%E5%92%8C%E5%AF%BC%E5%87%BA%E5%9B%BE%E7%89%87%E5%8A%9F%E8%83%BD/index.html"
+    "path": "technique/关于canvas实现签名和导出图片功能/index.html",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E5%85%B3%E4%BA%8Ecanvas%E5%AE%9E%E7%8E%B0%E7%AD%BE%E5%90%8D%E5%92%8C%E5%AF%BC%E5%87%BA%E5%9B%BE%E7%89%87%E5%8A%9F%E8%83%BD/index.html"
   },
   {
     "title": "ESP32以及expressJs连接EMQ X线上MQTT服务",
-    "category": "skill",
-    "href": "md.html?p=skill%2FESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2FESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1%2FREADME.md",
     "kind": "note",
-    "path": "skill/ESP32以及expressJs连接EMQ-X线上MQTT服务/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/ESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1/README.md"
+    "path": "technique/ESP32以及expressJs连接EMQ-X线上MQTT服务/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/ESP32%E4%BB%A5%E5%8F%8AexpressJs%E8%BF%9E%E6%8E%A5EMQ-X%E7%BA%BF%E4%B8%8AMQTT%E6%9C%8D%E5%8A%A1/README.md"
   },
   {
     "title": "使用ngrok实现内网穿透",
-    "category": "skill",
-    "href": "md.html?p=skill%2F%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2F%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F%2FREADME.md",
     "kind": "note",
-    "path": "skill/使用ngrok实现内网穿透/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F/README.md"
+    "path": "technique/使用ngrok实现内网穿透/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8ngrok%E5%AE%9E%E7%8E%B0%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F/README.md"
   },
   {
     "title": "关于ESP32通过MQTT控制电机的代码",
-    "category": "skill",
-    "href": "md.html?p=skill%2F%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2F%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81%2FREADME.md",
     "kind": "note",
-    "path": "skill/关于ESP32通过MQTT控制电机的代码/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81/README.md"
+    "path": "technique/关于ESP32通过MQTT控制电机的代码/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E5%85%B3%E4%BA%8EESP32%E9%80%9A%E8%BF%87MQTT%E6%8E%A7%E5%88%B6%E7%94%B5%E6%9C%BA%E7%9A%84%E4%BB%A3%E7%A0%81/README.md"
   },
   {
     "title": "使用爬虫抓取HCIA题目并写入word",
-    "category": "skill",
-    "href": "view.html?p=skill%2F%E4%BD%BF%E7%94%A8%E7%88%AC%E8%99%AB%E6%8A%93%E5%8F%96HCIA%E9%A2%98%E7%9B%AE%E5%B9%B6%E5%86%99%E5%85%A5word%2Findex.js",
+    "category": "technique",
+    "href": "view.html?p=technique%2F%E4%BD%BF%E7%94%A8%E7%88%AC%E8%99%AB%E6%8A%93%E5%8F%96HCIA%E9%A2%98%E7%9B%AE%E5%B9%B6%E5%86%99%E5%85%A5word%2Findex.js",
     "kind": "code",
-    "path": "skill/使用爬虫抓取HCIA题目并写入word/index.js",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E4%BD%BF%E7%94%A8%E7%88%AC%E8%99%AB%E6%8A%93%E5%8F%96HCIA%E9%A2%98%E7%9B%AE%E5%B9%B6%E5%86%99%E5%85%A5word/index.js"
+    "path": "technique/使用爬虫抓取HCIA题目并写入word/index.js",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E4%BD%BF%E7%94%A8%E7%88%AC%E8%99%AB%E6%8A%93%E5%8F%96HCIA%E9%A2%98%E7%9B%AE%E5%B9%B6%E5%86%99%E5%85%A5word/index.js"
   },
   {
     "title": "在 chrome 控制台输入 console.log 无任何输出",
-    "category": "skill",
-    "href": "md.html?p=skill%2F%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2F%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA%2FREADME.md",
     "kind": "note",
-    "path": "skill/在chrome控制台输入console.log无任何输出/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA/README.md"
+    "path": "technique/在chrome控制台输入console.log无任何输出/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/%E5%9C%A8chrome%E6%8E%A7%E5%88%B6%E5%8F%B0%E8%BE%93%E5%85%A5console.log%E6%97%A0%E4%BB%BB%E4%BD%95%E8%BE%93%E5%87%BA/README.md"
   },
   {
     "title": "JSON 转换中的精度问题",
-    "category": "skill",
-    "href": "md.html?p=skill%2FJSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2FJSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98%2FREADME.md",
     "kind": "note",
-    "path": "skill/JSON转换中的精度问题/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/JSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98/README.md"
+    "path": "technique/JSON转换中的精度问题/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/JSON%E8%BD%AC%E6%8D%A2%E4%B8%AD%E7%9A%84%E7%B2%BE%E5%BA%A6%E9%97%AE%E9%A2%98/README.md"
   },
   {
     "title": "nvm使用nvm ls available显示空列表",
-    "category": "skill",
-    "href": "md.html?p=skill%2Fnvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2Fnvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8%2FREADME.md",
     "kind": "note",
-    "path": "skill/nvm使用nvm-ls-available显示空列表/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/nvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8/README.md"
+    "path": "technique/nvm使用nvm-ls-available显示空列表/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/nvm%E4%BD%BF%E7%94%A8nvm-ls-available%E6%98%BE%E7%A4%BA%E7%A9%BA%E5%88%97%E8%A1%A8/README.md"
   },
   {
     "title": "DiskGenius 扩容硬盘时，硬盘显示加密并不可操作",
-    "category": "skill",
-    "href": "md.html?p=skill%2FDiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2FDiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C%2FREADME.md",
     "kind": "note",
-    "path": "skill/DiskGenius扩容硬盘时，硬盘显示加密并不可操作/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/DiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C/README.md"
+    "path": "technique/DiskGenius扩容硬盘时，硬盘显示加密并不可操作/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/DiskGenius%E6%89%A9%E5%AE%B9%E7%A1%AC%E7%9B%98%E6%97%B6%EF%BC%8C%E7%A1%AC%E7%9B%98%E6%98%BE%E7%A4%BA%E5%8A%A0%E5%AF%86%E5%B9%B6%E4%B8%8D%E5%8F%AF%E6%93%8D%E4%BD%9C/README.md"
   },
   {
     "title": "node自带的sqlite发生Error: statement has been finalized",
-    "category": "skill",
-    "href": "md.html?p=skill%2Fnode%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized%2FREADME.md",
+    "category": "technique",
+    "href": "md.html?p=technique%2Fnode%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized%2FREADME.md",
     "kind": "note",
-    "path": "skill/node自带的sqlite发生Error_statement_has_been_finalized/README.md",
-    "github": "https://github.com/SanMaoFan/code-record/tree/main/skill/node%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized/README.md"
+    "path": "technique/node自带的sqlite发生Error_statement_has_been_finalized/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/technique/node%E8%87%AA%E5%B8%A6%E7%9A%84sqlite%E5%8F%91%E7%94%9FError_statement_has_been_finalized/README.md"
   },
   {
     "title": "css 实现图片切换预览效果",
@@ -506,6 +498,14 @@ window.PORTAL_ENTRIES = [
     "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/Elasticsearch%E5%85%A5%E9%97%A8/README.md"
   },
   {
+    "title": "一个组件拿到 275+ 种文件预览能力",
+    "category": "learning",
+    "href": "md.html?p=learning%2F%E4%B8%80%E4%B8%AA%E7%BB%84%E4%BB%B6%E6%8B%BF%E5%88%B0275%2B%E7%A7%8D%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88%E8%83%BD%E5%8A%9B%E2%80%94%E2%80%94open-file-viewer%2FREADME.md",
+    "kind": "note",
+    "path": "learning/一个组件拿到275+种文件预览能力——open-file-viewer/README.md",
+    "github": "https://github.com/SanMaoFan/code-record/tree/main/learning/%E4%B8%80%E4%B8%AA%E7%BB%84%E4%BB%B6%E6%8B%BF%E5%88%B0275%2B%E7%A7%8D%E6%96%87%E4%BB%B6%E9%A2%84%E8%A7%88%E8%83%BD%E5%8A%9B%E2%80%94%E2%80%94open-file-viewer/README.md"
+  },
+  {
     "title": "await-to-js",
     "category": "plugins",
     "href": "view.html?p=plugins%2Fawait-to-js%2Findex.js",
@@ -700,13 +700,13 @@ window.PORTAL_ENTRIES = [
 ];
 window.PORTAL_META = {
   "counts": {
-    "code": 35,
+    "code": 34,
     "demo": 33,
     "doc": 1,
-    "note": 18
+    "note": 19
   },
   "categories": [
-    "skill",
+    "technique",
     "css",
     "learning",
     "plugins",
